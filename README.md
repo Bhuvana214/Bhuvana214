@@ -64,8 +64,8 @@ Participated in the **OpenADMET CYP prediction challenge**, working on machine-l
 
 | Prediction task | Rank | Score |
 |---|---:|---:|
-| Regression | **69 / 261** | 0.5486 |
-| Time-dependent inhibition (TDI) | **9 / 137** | 0.4199 |
+| Direct Inhibition Regression | **193 / 261** | 0.5486 |
+| Time-dependent inhibition (TDI) | **113 / 137** | 0.4199 |
 
 My modelling work explored ECFP4 molecular fingerprints and RDKit descriptors for molecular representation. This challenge strengthened my practical understanding of ADMET prediction, feature engineering, and model evaluation.
 
