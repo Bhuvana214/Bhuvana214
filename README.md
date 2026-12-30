@@ -1,129 +1,97 @@
+<div align="center">
 
+<img src="assets/github-banner.svg" alt="Bhuvana | Scientific AI and Computational Drug Discovery" width="100%" />
 
-<!-- ===================== HEADER ===================== -->
+# Hi, I'm Bhuvana 👋
 
-<h1 align="center">Hi 👋, I'm Bhuvana</h1>
-<h3 align="center">AI/ML Data Scientist | Biopharma | Drug Discovery</h3>
+### Machine Learning Engineer | AI/ML Engineer | Computational Drug Discovery
 
-<p align="center">
-🔬 AI for Drug Discovery & Life Sciences <br>
-🧠 Computational chemistry and  Biology | Organic chemistry | Scientific AI | Global Regulatory Affairs <br>
-🚀 Building intelligent systems with ML, Deep Learning & Cloud
+Building at the intersection of **machine learning, chemistry, and pharmaceutical research**.
+
+[LinkedIn](https://www.linkedin.com/in/bhuvana794) • [Email](mailto:bhavani.junapudi@gmail.com) • [GitHub](https://github.com/Bhuvana214)
+
+</div>
+
+---
+
+## About Me
+
+I have an academic background in **Organic Chemistry** and an interest in applying AI and machine learning to scientific and pharmaceutical problems.
+
+- Exploring computational drug discovery, molecular modelling, and scientific machine learning.
+- Working with molecular representations, cheminformatics, and predictive modelling.
+- Familiar with pharmaceutical **Regulatory Affairs**, including FDA, EMA, and CDSCO frameworks.
+- Interested in building practical, reproducible data and ML workflows.
+
+## Technical Skills
+
+**Programming & Data:** Python, NumPy, pandas  
+**Machine Learning:** scikit-learn, XGBoost, LightGBM, CatBoost  
+**Cheminformatics:** RDKit, molecular descriptors, molecular fingerprints  
+**Scientific Areas:** Computational chemistry, drug–drug interaction modelling, ADMET prediction  
+**Other:** Git, GitHub, Jupyter Notebook, Regulatory Affairs fundamentals
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,git,github,aws" alt="Technical skills icons" />
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/github/followers/Bhuvana214?style=for-the-badge" />
-<img src="https://img.shields.io/github/stars/Bhuvana214?style=for-the-badge" />
-</p>
+## Featured Projects
+
+### 1. Molecular Property Prediction & Drug–Drug Interaction Modelling
+[View repository](https://github.com/Bhuvana214/ML_-predicting_Drug_Drug_interation)
+
+- Exploring molecular features and cheminformatics workflows for predictive modelling.
+- Using RDKit-derived molecular descriptors and machine-learning methods.
+- Applying data-driven approaches to drug–drug interaction research.
+
+### 2. Gradient Boosting Projects
+[View repository](https://github.com/Bhuvana214/Gradient-Boosting-Projects---XGBoost-LightGBM-and-CatBoost)
+
+- Hands-on projects with XGBoost, LightGBM, and CatBoost.
+- Focus on model training, evaluation, and comparing gradient-boosting approaches.
+- Building practical end-to-end machine-learning workflows.
+
+## OpenADMET CYP Challenge
+
+Participated in the **OpenADMET CYP prediction challenge**, working on machine-learning predictions for four cytochrome P450 (CYP) enzymes:
+
+- CYP1A2
+- CYP2C9
+- CYP2D6
+- CYP3A4
+
+**Leaderboard standings recorded for my submissions:**
+
+| Prediction task | Rank | Score |
+|---|---:|---:|
+| Regression | **69 / 261** | 0.5486 |
+| Time-dependent inhibition (TDI) | **9 / 137** | 0.4199 |
+
+My modelling work explored ECFP4 molecular fingerprints and RDKit descriptors for molecular representation. This challenge strengthened my practical understanding of ADMET prediction, feature engineering, and model evaluation.
+
+*Note: This challenge is listed as experience; the project code and submission artifacts are not published in this profile.*
+
+## Areas of Interest
+
+- AI/ML for drug discovery
+- ADMET and toxicity prediction
+- Computational chemistry and cheminformatics
+- Molecular property prediction
+- Drug–drug interaction modelling
+- Scientific data science
+- Pharmaceutical Regulatory Affairs
+
+## Connect
+
+- **LinkedIn:** [Bhuvana](https://www.linkedin.com/in/bhuvana794)
+- **Email:** [bhavani.junapudi@gmail.com](mailto:bhavani.junapudi@gmail.com)
 
 ---
 
+<div align="center">
 
-<!-- ===================== VALUE PROPOSITION ===================== -->
+*Applying machine learning to meaningful problems in chemistry and pharmaceutical science.*
 
-## 🧬 What I Do
+</div>
 
-I build AI systems that accelerate **drug discovery and biomedical research**, focusing on:
 
-- 🧠 Scientific document intelligence (RAG systems)
-- 🔬 Molecular property prediction (RDKit + ML)
-- 📊 Data-driven biological insights
-- ☁️ Scalable ML pipelines.
-
----
-
-<!-- ===================== TECH STACK ===================== -->
-
-## 🛠️ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,aws,git,github,Scikit-learn" />
-</p>
-
-**Core Skills**
-- Machine Learning, Deep Learning 
-- NumPy, pandas, scikit-learn  
-- BioPython, RDKit  
-- Data Analysis & Modeling  
-
----
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-
-## 🚀 Featured Projects
-
-### 🧠 AI Research Assistant for Drug Discovery  
-🔗 https://github.com/Bhuvana214/ai-drug-discovery-rag  
-
-- Built a **RAG-based system** to extract insights from scientific papers  
-- Reduced manual research time by ~70%  
-- Integrated embeddings + vector search + LLM  
-
----
-
-### 🔬 Molecular Property Prediction  
-🔗 https://github.com/Bhuvana214/ML_-predicting_Drug_Drug_interation
-
-- Predicted chemical properties using **RDKit + ML models**  
-- Applied feature engineering on molecular descriptors  
-- Useful for early-stage drug screening  
-
----
-
-### 📊 End-to-End Data Science Pipeline  
-🔗 https://github.com/Bhuvana214/Gradient-Boosting-Projects---XGBoost-LightGBM-and-CatBoost 
-
-- Full pipeline: data cleaning → modeling → evaluation  
-- Built production-style ML workflow  
-
----
-
-<!-- ===================== VISUAL PROOF ===================== -->
-
-## 📷 Project Showcase
-
-<p align="center">
-<img src="<img width="910" height="547" alt="image_20260216T065035.png" src="https://github.com/user-attachments/assets/004020dd-956b-4433-9612-5afeb14e0519" />
-<img src="<img width="700" height="500" alt="Drug-Gene-interation(cytoscape).csv_MCC_top10_with_neighbors_and_shortest_paths.png" src="https://github.com/user-attachments/assets/697d2d9d-034f-4dcd-aa25-2435690e94e7" />
-
-</p>
-
----
-
-<!-- ===================== GITHUB STATS ===================== -->
-
-## 📈 GitHub Insights
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Bhuvana214&show_icons=true&theme=tokyonight" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bhuvana214&theme=tokyonight" />
-</p>
-
----
-
-<!-- ===================== DIFFERENTIATOR ===================== -->
-
-## 🎯 Why Me?
-
-- Unique combination of ** Chemistry & Biology + AI + Data Science**
-- Focused on **real-world scientific problems**
-- Strong foundation in **both domain & technology**
-
----
-
-<!-- ===================== CONTACT ===================== -->
-
-## 🌐 Connect With Me
-
-<p align="center">
-<a href="https://www.linkedin.com/in/bhuvana794">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-<a href="mailto:bhavani.junapudi@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-</p>
-
----
-
-⭐ *Transforming biological and chemical  data into intelligent insights using AI*
