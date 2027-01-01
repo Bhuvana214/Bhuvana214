@@ -19,7 +19,7 @@ Building at the intersection of **machine learning, chemistry, and pharmaceutica
 I have an academic background in **Organic Chemistry** and an interest in applying AI and machine learning to scientific and pharmaceutical problems.
 
 - Exploring computational drug discovery, molecular modelling, and scientific machine learning.
-- Working with molecular representations, cheminformatics, and predictive modelling.
+- Working with molecular representations, cheminformatics, and predictive modelling, MD stimulation, Molecular docking
 - Familiar with pharmaceutical **Regulatory Affairs**, including FDA, EMA, and CDSCO frameworks.
 - Interested in building practical, reproducible data and ML workflows.
 
